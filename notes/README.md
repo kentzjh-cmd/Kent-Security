@@ -4,6 +4,7 @@
 
 | 日期 | 标题 | 主题 | 状态 |
 | --- | --- | --- | --- |
+| 2026-12-31 | [攻防不对称的底层逻辑：ROI、白盒杠杆与相对安全的保质期](2026-12-31-security-economics-whitebox-leverage-relative-safety.md) | threat-modeling / ai-security / sec-eng | published |
 | 2026-12-08 | [Fail-Closed 的工程落地悖论：用「隐蔽护栏」与最低阻力路径替代零和博弈](2026-12-08-fail-closed-invisible-guardrails.md) | iam / threat-modeling / sec-eng | published |
 | 2026-11-30 | [弥合安全规范与现实落地的断层：在抽象原则与云原生配置之间建立「工程中间层」](2026-11-30-bridging-security-standards-and-cloud-reality.md) | threat-modeling / sec-eng | published |
 | 2026-11-26 | [Skill 安全分析中的语义切片困境：去语境化逻辑成立，但攻防信任假设不对等](2026-11-26-skill-scan-semantic-slicing-and-asymmetric-defense.md) | ai-security / threat-modeling / sec-eng | published |
